@@ -3,13 +3,13 @@
 ## check at local
 
 ```
-$ hugo server -t beautifulhugo -w -D
+$ hugo server -t minimage -w -D
 ```
 
 ## build
 
 ```
-$ hugo -t beautifulhugo
+$ hugo -t minimage
 ```
 
 ## Deploy
